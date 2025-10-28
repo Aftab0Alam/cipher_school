@@ -1,0 +1,18 @@
+:root {
+  --bg: #0f172a;
+  --panel: #0b1220;
+  --accent: #06b6d4;
+  --text: #e6eef6;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:var(--text)}
+.app{display:flex;height:100vh;gap:12px;padding:12px}
+.left{width:320px;background:var(--panel);padding:12px;border-radius:8px;display:flex;flex-direction:column}
+.files{flex:1;overflow:auto}
+.toolbar{display:flex;gap:8px;margin-bottom:8px}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 10px;border-radius:6px;cursor:pointer;color:var(--text)}
+.editor{flex:1;border-radius:8px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.preview{flex:1;border-radius:8px;overflow:hidden;background:#fff;padding:8px}
+.main{flex:1;display:flex;flex-direction:column;gap:12px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:8px}
+.file-item{padding:8px;border-radius:6px;margin-bottom:6px;background:rgba(255,255,255,0.02);cursor:pointer}
